@@ -1,0 +1,59 @@
+{
+  "run": {
+    "id": "demo-fridge-recipes-0001",
+    "idea": "A fridge recipe maker: an app that knows what's in my fridge and suggests what to cook, prioritizing ingredients close to expiry.",
+    "status": "completed",
+    "report_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n# eurekai Report: AI Fridge Recipe Maker\n\n## Executive Summary\n- Idea: an app that knows what's in your fridge and tells you what to cook — expiry-aware, waste-reducing.\n- Verdict: **viable niche, hard distribution** — pursue only with a strong organic-content channel plan.\n- MVP is 3–4 months for a small team; inventory capture (not recipe AI) is the core technical risk.\n- Competition is broad but fragmented; no one owns \"fridge-first\" cooking yet.\n- Food-waste framing is the differentiator with both users and potential retail partners.\n- Consumer willingness to pay is modest ($3–6/mo, 2–5% conversion) — revenue ceiling is real.\n- Strongest upside is not the app itself but partnerships (retail baskets, appliance OEMs).\n\n## Feasibility\n- An MVP (photo/receipt-based fridge inventory + recipe matching via an LLM) is buildable by a 2–3 person team in ~3–4 months; the hard part is inventory accuracy, not recipe generation.\n- No regulatory blockers for recipe suggestions; nutrition/allergy claims need disclaimers in the EU [efsa.europa.eu](https://efsa.europa.eu).\n- Comparable apps (SuperCook, Samsung Food) shipped v1 with manual pantry entry — photo recognition can come later.\n- Key dependency: a recipe corpus with usage rights; open datasets like RecipeNLG exist [recipenlg.cs.put.poznan.pl](https://recipenlg.cs.put.poznan.pl).\n\n#### Sources\n- [efsa.europa.eu](https://efsa.europa.eu)\n- [recipenlg.cs.put.poznan.pl](https://recipenlg.cs.put.poznan.pl)\n\n## Competitors\n- Direct: SuperCook (ingredient-based search, free), Samsung Food/Whisk (pantry + meal planning), Cooklist (grocery-account sync), Emptymyfridge.\n- Indirect: ChatGPT/Claude used ad hoc ('what can I cook with…'), classic recipe portals (Chefkoch, AllRecipes) with ingredient filters.\n- Traction signals: SuperCook >10M app downloads [play.google.com](https://play.google.com); Whisk acquired by Samsung in 2019 [techcrunch.com](https://techcrunch.com).\n- Visible gap: none combine automatic fridge tracking, expiry-driven prioritization, and household waste metrics well.\n\n#### Sources\n- [play.google.com](https://play.google.com)\n- [techcrunch.com](https://techcrunch.com)\n\n## Market & State of the Art\n- Recipe-app market estimated around $1–1.5B globally, growing ~10%/yr [businessofapps.com](https://businessofapps.com).\n- Food-waste reduction is a strong adjacent driver: households waste ~74 kg/person/yr [unep.org](https://unep.org).\n- Trend: LLM-powered cooking assistants replacing keyword-based recipe search since 2023–2024.\n- Market is fragmenting — many small apps, no dominant fridge-first player.\n\n#### Sources\n- [businessofapps.com](https://businessofapps.com)\n- [unep.org](https://unep.org)\n\n## Technical Challenges\n- Fridge inventory capture is the genuinely hard problem: photo recognition of partial/occluded items is unreliable; receipt import (retailer APIs/OCR) is the pragmatic path.\n- Recipe matching under real constraints (quantities, substitutions, dietary limits) needs a hybrid of retrieval + LLM reasoning, not pure generation.\n- Hallucinated recipes/unsafe substitutions require guardrails and a curated base corpus.\n- Build-vs-buy: LLM APIs commodity; barcode DBs (Open Food Facts) free [openfoodfacts.org](https://openfoodfacts.org).\n\n#### Sources\n- [openfoodfacts.org](https://openfoodfacts.org)\n\n## Revenue Potential\n- Realistic wedge: freemium consumer app; comparable cooking apps convert 2–5% to paid at $3–6/month [businessofapps.com](https://businessofapps.com).\n- Sanity numbers: 100k MAU × 3% paid × $4/mo ≈ $144k ARR — a lifestyle business unless distribution is exceptional.\n- Upside paths: grocery-retailer partnerships (basket-filling referrals) and appliance OEM licensing (smart fridges).\n- Willingness to pay is modest; waste-savings framing ('save €300/yr') tests better than convenience framing.\n\n#### Sources\n- [businessofapps.com](https://businessofapps.com)\n\n## Business Model\n- Freemium subscription is the category norm; ads underperform in cooking contexts.\n- CAC via app stores is high; organic channels (TikTok/Reels 'cook from my fridge' content) drove SuperCook-class growth cheaply.\n- Unit economics sketch: $4/mo price, ~$0.15/mo LLM cost per active user at moderate usage, app-store 15–30% cut → healthy margin at scale, thin at small scale.\n- Failed-pattern warning: pure pantry trackers churn fast; recipes must deliver daily value, tracking stays invisible.\n\n#### Sources\n\n\n## Verdict\n| Dimension | Score |\n|---|---|\n| Feasibility | 8 |\n| Competitors | 5 |\n| Market & State of the Art | 6 |\n| Technical Challenges | 6 |\n| Revenue Potential | 4 |\n| Business Model | 5 |\n| **Overall** | **5.5 — pivot** |\n\n- Build only with a credible zero-CAC distribution channel already in hand.\n- Consider B2B2C pivot: white-label for grocery retailers or appliance makers.\n- The waste-reduction angle is the defensible story; lead with it.\n\n## Key Sources\n- [businessofapps.com](https://businessofapps.com)\n- [unep.org](https://unep.org)\n- [openfoodfacts.org](https://openfoodfacts.org)\n",
+    "research_model": "claude-sonnet-5",
+    "synthesis_model": "claude-opus-5",
+    "research_minutes": 5,
+    "report_pages": 5,
+    "total_cost_usd": null,
+    "created_at": "2026-08-14T08:00:00+00:00",
+    "completed_at": "2026-08-14T08:09:00+00:00"
+  },
+  "dimensions": [
+    {
+      "dimension": "feasibility",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- An MVP (photo/receipt-based fridge inventory + recipe matching via an LLM) is buildable by a 2–3 person team in ~3–4 months; the hard part is inventory accuracy, not recipe generation.\n- No regulatory blockers for recipe suggestions; nutrition/allergy claims need disclaimers in the EU [efsa.europa.eu](https://efsa.europa.eu).\n- Comparable apps (SuperCook, Samsung Food) shipped v1 with manual pantry entry — photo recognition can come later.\n- Key dependency: a recipe corpus with usage rights; open datasets like RecipeNLG exist [recipenlg.cs.put.poznan.pl](https://recipenlg.cs.put.poznan.pl).\n\n#### Sources\n- [efsa.europa.eu](https://efsa.europa.eu)\n- [recipenlg.cs.put.poznan.pl](https://recipenlg.cs.put.poznan.pl)",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    },
+    {
+      "dimension": "competitors",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- Direct: SuperCook (ingredient-based search, free), Samsung Food/Whisk (pantry + meal planning), Cooklist (grocery-account sync), Emptymyfridge.\n- Indirect: ChatGPT/Claude used ad hoc ('what can I cook with…'), classic recipe portals (Chefkoch, AllRecipes) with ingredient filters.\n- Traction signals: SuperCook >10M app downloads [play.google.com](https://play.google.com); Whisk acquired by Samsung in 2019 [techcrunch.com](https://techcrunch.com).\n- Visible gap: none combine automatic fridge tracking, expiry-driven prioritization, and household waste metrics well.\n\n#### Sources\n- [play.google.com](https://play.google.com)\n- [techcrunch.com](https://techcrunch.com)",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    },
+    {
+      "dimension": "market_state",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- Recipe-app market estimated around $1–1.5B globally, growing ~10%/yr [businessofapps.com](https://businessofapps.com).\n- Food-waste reduction is a strong adjacent driver: households waste ~74 kg/person/yr [unep.org](https://unep.org).\n- Trend: LLM-powered cooking assistants replacing keyword-based recipe search since 2023–2024.\n- Market is fragmenting — many small apps, no dominant fridge-first player.\n\n#### Sources\n- [businessofapps.com](https://businessofapps.com)\n- [unep.org](https://unep.org)",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    },
+    {
+      "dimension": "technical_challenges",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- Fridge inventory capture is the genuinely hard problem: photo recognition of partial/occluded items is unreliable; receipt import (retailer APIs/OCR) is the pragmatic path.\n- Recipe matching under real constraints (quantities, substitutions, dietary limits) needs a hybrid of retrieval + LLM reasoning, not pure generation.\n- Hallucinated recipes/unsafe substitutions require guardrails and a curated base corpus.\n- Build-vs-buy: LLM APIs commodity; barcode DBs (Open Food Facts) free [openfoodfacts.org](https://openfoodfacts.org).\n\n#### Sources\n- [openfoodfacts.org](https://openfoodfacts.org)",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    },
+    {
+      "dimension": "revenue_potential",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- Realistic wedge: freemium consumer app; comparable cooking apps convert 2–5% to paid at $3–6/month [businessofapps.com](https://businessofapps.com).\n- Sanity numbers: 100k MAU × 3% paid × $4/mo ≈ $144k ARR — a lifestyle business unless distribution is exceptional.\n- Upside paths: grocery-retailer partnerships (basket-filling referrals) and appliance OEM licensing (smart fridges).\n- Willingness to pay is modest; waste-savings framing ('save €300/yr') tests better than convenience framing.\n\n#### Sources\n- [businessofapps.com](https://businessofapps.com)",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    },
+    {
+      "dimension": "business_model",
+      "status": "completed",
+      "content_md": "> **Demo data** — illustrative fixture content, not real web research.\n\n- Freemium subscription is the category norm; ads underperform in cooking contexts.\n- CAC via app stores is high; organic channels (TikTok/Reels 'cook from my fridge' content) drove SuperCook-class growth cheaply.\n- Unit economics sketch: $4/mo price, ~$0.15/mo LLM cost per active user at moderate usage, app-store 15–30% cut → healthy margin at scale, thin at small scale.\n- Failed-pattern warning: pure pantry trackers churn fast; recipes must deliver daily value, tracking stays invisible.\n\n#### Sources\n",
+      "started_at": "2026-08-14T08:00:30+00:00",
+      "finished_at": "2026-08-14T08:05:30+00:00"
+    }
+  ]
+}

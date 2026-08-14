@@ -1,0 +1,28 @@
+[project]
+name = "eurekai"
+version = "0.1.0"
+description = "eurekai backend — multi-agent idea deep-research pipeline"
+readme = "README.md"
+authors = [
+    { name = "Alan Kohler", email = "Alan.kohler@adesso.ch" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "claude-agent-sdk>=0.2.138",
+    "fastapi>=0.141.1",
+    "psycopg[binary]>=3.3.4",
+    "pydantic-settings>=2.15.0",
+    "sqlalchemy>=2.0.52",
+    "uvicorn[standard]>=0.52.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.13,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+]
